@@ -80,7 +80,7 @@ jobs:
       # differ (CONTRIBUTING.md, "When the hashes differ").
       - name: Upload build fingerprints
         if: always()
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: TCNewPlus-fingerprints
           path: build\fingerprint-*.txt
@@ -91,7 +91,7 @@ jobs:
       # It is not published as a GitHub Release — that step is done locally
       # after GPG-signing the artifact.
       - name: Upload distributable ZIP
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: TCNewPlus-dist
           path: dist\*.zip
